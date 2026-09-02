@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.atomno-mcp/mcp-sanctions",
+  "title": "mcp-sanctions",
+  "description": "Sanctions/watchlist screening (RF, OFAC, EU, UK, UN) with confidence levels for KYC/AML.",
+  "repository": {
+    "url": "https://github.com/atomno-mcp/mcp-sanctions",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "atomno-mcp-sanctions",
+      "version": "0.1.1",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "MCP_SANCTIONS_API_KEY",
+          "description": "API key (Pro tier) for sanctions/watchlist screening against public lists.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
