@@ -4,12 +4,12 @@ build-backend = "hatchling.build"
 
 [project]
 name = "atomno-mcp-sanctions"
-version = "0.1.1"
+version = "0.1.2"
 description = "MCP server: sanctions and watchlist screening for persons and entities — Rosfinmonitoring, OFAC SDN, EU, UK OFSI, UN lists. Neutral match results with confidence levels; advisory KYC/AML compliance tool."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-authors = [{ name = "atomno-mcp", email = "hello@atomno.ru" }]
+authors = [{ name = "atomno-mcp", email = "hello@atomno-mcp.ru" }]
 keywords = [
   "mcp",
   "model-context-protocol",
